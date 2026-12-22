@@ -1,0 +1,200 @@
+## Scene 1: Welcome
+Welcome to Made of Code.
+Look at this apple, turning slowly on the left.
+It looks real. But no camera ever saw it.
+Every curve, shine, and tiny dot is made from code.
+Today, we build it from nothing, step by step.
+The real code appears on the right.
+You can download all of it. The link is in the description.
+Stay till the end, and I will show you how to change this apple with one number.
+If you enjoy this, please subscribe.
+Watch this apple fade away.
+## Scene 2: One tiny dot
+Here is a blank screen.
+But look closely. One tiny dot just woke up.
+Now three. Now ten.
+This whole screen is made of millions of dots like these.
+A full HD screen has more than two million of them.
+We call them pixels.
+Your phone has millions of them. So does the screen you are using right now.
+Each one can be any colour you like.
+Together, they make every picture, every game, every video.
+Code is how we tell each pixel what to do.
+So let us wake up a few more.
+## Scene 3: Points in space
+Every apple starts as a simple ball.
+In 3D, a ball is called a sphere.
+To make one, the code places points in space.
+Each point has three numbers.
+One for left and right.
+One for up and down.
+And one for near and far.
+That is all a computer needs to place a point anywhere.
+Think of it like a connect-the-dots game, but in three directions.
+The dots are invisible at first. Then we make them glow.
+Here is a quick question. How many points do you think we need?
+Not millions. A few thousand is enough.
+Here is the part I love.
+We do not place each point by hand.
+We tell the computer, repeat this many times.
+That is called a loop.
+One small loop can place thousands of points.
+See if you can spot it on the right.
+Now, the code connects the points with thin lines.
+Each line joins two neighbours.
+Slowly, a net appears around the ball.
+When enough lines meet, they make tiny flat faces.
+With enough faces, the surface looks smooth.
+There is no magic here.
+Just points, lines, and numbers.
+Remember that. Almost everything on a screen comes down to those three things.
+Right now, it is a perfect ball.
+But a real apple is never perfect.
+So let us change that.
+## Scene 4: The shape of an apple
+Look at a real apple for a moment.
+It is wider at the top.
+And a little narrower near the bottom.
+So we move the points, just a little.
+Points near the top move outward.
+Points near the bottom move inward.
+Do you see the shoulders forming?
+Pause the video if you like, and look at a fruit bowl. I bet none of those apples is a perfect ball either.
+Next, the top.
+An apple has a soft dip where the stem sits.
+So the code pushes the top points down, in a smooth curve.
+A gentle dent, not a sharp one.
+We do the same at the bottom, but smaller.
+That is where the apple's flower used to be.
+Now I add a tiny bit of randomness.
+One side grows a little bigger.
+Another side, a little smaller.
+Why?
+Because nature is never perfectly even.
+Look at leaves, clouds, or your own hands. Nothing is exactly the same twice.
+And good code should not be either.
+Here is a fun fact.
+Many of these curves come from two simple friends, sine and cosine.
+Yes, the same ones from school maths.
+They draw waves, circles, and curves.
+## Scene 5: The stem
+Now, the stem.
+A stem is just a thin curve.
+We give it a gentle bend, like it grew in the wind.
+Then we give the curve some thickness.
+Now it is a real little stalk.
+Real stems are bumpy, so ours should be too.
+We colour it a dark, dry brown.
+And we make the surface rough, not shiny.
+At the tip, we add a pale, freshly broken end.
+See how the apple already feels more real?
+## Scene 6: The skin
+Now, my favourite part. The skin.
+A real apple is never one flat red.
+It is red in some places, and yellow in others.
+Look near the stem. It is a little yellow there.
+On the sides, the red gets deeper.
+Different apples have different patterns. Gala, Fuji, and Red Delicious all look different.
+So the code mixes two colours.
+It decides where each one goes.
+Then it adds soft noise, to make little streaks.
+That is what makes the colour feel alive.
+Honestly, this part took me the longest to get right.
+I kept changing one number, looking, and changing it again.
+Now look closely at a real apple.
+You will find tiny pale dots on the skin.
+So we add those too.
+They are really small.
+But your eyes notice them, even when you do not.
+They make this look like fruit, and not plastic.
+Here is a little tip.
+When you want something to look natural, avoid flat colours and straight lines.
+Add small changes, here and there.
+## Scene 7: Light and shine
+Colour alone is not enough.
+A real object needs light.
+So the code places a big, soft light.
+Just like in a photo studio.
+Now one side is bright.
+The other side falls into shade.
+Then we add a second light, behind the apple.
+It draws a thin glow along the edge.
+That is what makes the apple stand out from the background.
+A gentle third light fills the dark side.
+So it does not turn black.
+Photographers call these three the key, the rim, and the fill.
+Next time you see a product photo, look for them. Once you see them, you cannot unsee them.
+Do you see the soft shadow below?
+That gives the apple its weight.
+Without a shadow, an object looks like it is floating.
+Now, the shine.
+Apples make their own thin, waxy layer.
+It reflects light, just a little.
+So we tell the code how smooth the surface is.
+A bit smoother, and it looks fresh.
+A bit rougher, and it looks dry.
+There is one more trick.
+Light does not just bounce off the skin.
+It goes inside a tiny bit, and spreads out.
+That gives the soft, warm glow you see near the edges.
+It has a fancy name. Subsurface scattering.
+But you do not need to remember it.
+Just enjoy the glow.
+## Scene 8: The camera
+Now, let us add a camera.
+Photographers use a lens that softens the background.
+We can do the same in code.
+The apple stays sharp.
+Everything behind it turns soft.
+Cameras do this because a lens can only focus on one distance at a time.
+That small touch makes a big difference.
+Your eyes read it as a real photo.
+Take a moment to look at the apple now.
+Does it look like something you could pick up?
+## Scene 9: The spin
+Now, let us make it turn.
+In every frame, the apple turns a tiny bit.
+It turns, and it tips, so we can see every side.
+The top. The bottom. All the way around.
+Watch how the light slides over the skin.
+This is the real test.
+If the light moves naturally, the object feels real.
+Then the computer draws every single frame.
+Each one takes time.
+For this apple, the computer drew more than a hundred pictures.
+This is the slow part.
+It can take hours. That is why I start it, and go and make some tea.
+While it works, I will tell you something.
+You do not need to know everything to begin.
+I started with one dot too.
+## Scene 10: Try it yourself
+Now, here is something fun.
+Everything you saw is controlled by numbers.
+Open the code you downloaded.
+Find the line that sets the colour.
+Change it, and run it again.
+Your apple turns green.
+Find the line that sets the shine.
+Make it smaller, and the apple looks dry.
+Make it bigger, and it looks wet.
+One number can change a whole picture.
+Try something silly. Make it huge. Make it tiny. Break it on purpose.
+Breaking things is how you learn.
+That is the real power of code.
+Play with it for a few minutes.
+You will learn more than you expect.
+## Scene 11: Goodbye
+And there it is.
+An apple, made only of code.
+It began as a single dot.
+Then points, then a ball.
+Then a shape, a stem, a skin, and light.
+Now it is your turn.
+Download the source code from the description.
+If you make something you like, I would love to hear about it.
+Thank you for spending this time with me.
+It really means a lot.
+If you enjoyed this, please subscribe.
+That way, you will not miss the next build.
+I will see you again soon.
+Till then, keep coding.
